@@ -1,0 +1,10 @@
+Welcome to the Asana_full_stack wiki!
+
+MVP list:
+Asana
+-Projects
+-Tasks
+-Teams
+-Profile for each user
+-Bonus: Calendar
+-Bonus: Comments on task
