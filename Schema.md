@@ -1,4 +1,4 @@
-Users
+`Users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -14,7 +14,7 @@ index on username, unique: true
 index on email, unique: true
 index on session_token, unique: true
 
-Projects
+`Projects`
 
 | column name      | data type | details                                |
 |------------------|-----------|----------------------------------------|
@@ -28,7 +28,7 @@ Projects
 project_owner_id references users
 index on project_owner_id
 
-Tasks
+`Tasks`
 
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
@@ -46,7 +46,7 @@ author_id, assignee_id reference users
 project_id references projects
 index on project_id, author_id
 
-Teams (join table)
+`Teams` (join table)
 
 | column name      | data type | details                       |
 |------------------|-----------|-------------------------------|
