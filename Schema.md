@@ -1,14 +1,14 @@
  ## `users`
 
-| **column name**     | **data type** | **details**                   |
+| column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
-| email           | string    | not null, indexed, unique |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 * index on username, unique: true
 * index on email, unique: true
@@ -18,12 +18,12 @@
 
 | column name      | data type | details                                |
 |------------------|-----------|----------------------------------------|
-| id               | integer   | not null, primary key                  |
-| title            | string    | not null, indexed, unique              |
-| description      | text      | not null                               |
-| project_owner_id | integer   | not null, indexed, unique, foreign key |
-| start_date       | datetime  | not null                               |
-| end_date         | datetime  | not null                               |
+| `id`               | integer   | not null, primary key                  |
+| `title`            | string    | not null, indexed, unique              |
+| `description`      | text      | not null                               |
+| `project_owner_id` | integer   | not null, indexed, unique, foreign key |
+| `start_date`       | datetime  | not null                               |
+| `end_date`         | datetime  | not null                               |
 
 * `project_owner_id` references users
 * index on project_owner_id
@@ -32,15 +32,15 @@
 
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
-| id          | integer   | not null, primary key                  |
-| title       | string    | not null, indexed, unique              |
-| description | text      | not null                               |
-| author_id   | integer   | not null, indexed, unique, foreign key |
-| project_id  | integer   | not null, indexed, unique, foreign key |
-| assignee_id | integer   | not null, foreign key                  |
-| milestone   | boolean   | not null                               |
-| start_date  | datetime  |                                        |
-| end_date    | datetime  | not null                               |
+| `id`          | integer   | not null, primary key                  |
+| `title`       | string    | not null, indexed, unique              |
+| `description` | text      | not null                               |
+| `author_id`   | integer   | not null, indexed, unique, foreign key |
+| `project_id`  | integer   | not null, indexed, unique, foreign key |
+| `assignee_id` | integer   | not null, foreign key                  |
+| `milestone`   | boolean   | not null                               |
+| `start_date`  | datetime  |                                        |
+| `end_date`    | datetime  | not null                               |
 
 * `author_id`, assignee_id reference users
 * `project_id` references projects
@@ -50,9 +50,9 @@
 
 | column name      | data type | details                       |
 |------------------|-----------|-------------------------------|
-| project_id       | integer   | not null, unique, foreign key |
-| project_owner_id | integer   | not null, unique, foreign key |
-| teammate_id      | integer   | not null, foreign key         |
+| `project_id`       | integer   | not null, unique, foreign key |
+| `project_owner_id` | integer   | not null, unique, foreign key |
+| `teammate_id`      | integer   | not null, foreign key         |
 
 * `project_id` references projects
 * `project_owner_id`, teammate_id reference users
