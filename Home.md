@@ -5,7 +5,7 @@ MVP list:
 Asana
 * Projects
 * Tasks
-*Teams
+* Teams
 * Profile for each user
 * Bonus: Calendar
 * Bonus: Comments on task
