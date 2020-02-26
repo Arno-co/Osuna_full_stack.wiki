@@ -14,7 +14,7 @@ index on username, unique: true
 index on email, unique: true
 index on session_token, unique: true
 
-`**Projects**`
+## `projects`
 
 | column name      | data type | details                                |
 |------------------|-----------|----------------------------------------|
@@ -28,7 +28,7 @@ index on session_token, unique: true
 * `project_owner_id` references users
 * index on project_owner_id
 
-`**Tasks**`
+## `tasks`
 
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
@@ -46,7 +46,7 @@ index on session_token, unique: true
 * `project_id` references projects
 * index on project_id, author_id
 
-`**Teams**` (join table)
+## `teams` (join table)
 
 | column name      | data type | details                       |
 |------------------|-----------|-------------------------------|
