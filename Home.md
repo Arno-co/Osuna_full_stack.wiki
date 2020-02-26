@@ -10,5 +10,5 @@ Asana
 -Bonus: Comments on task
 
 
-[Schema](https://github.com/Arno-co/Asana_full_stack/wiki/Home/Schema)
+[Schema](https://github.com/Arno-co/Asana_full_stack/wiki/Schema)
 
