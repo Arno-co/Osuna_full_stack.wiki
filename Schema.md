@@ -1,4 +1,4 @@
-`Users`
+`**Users**`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -14,7 +14,7 @@ index on username, unique: true
 index on email, unique: true
 index on session_token, unique: true
 
-`Projects`
+`**Projects**`
 
 | column name      | data type | details                                |
 |------------------|-----------|----------------------------------------|
@@ -25,10 +25,10 @@ index on session_token, unique: true
 | start_date       | datetime  | not null                               |
 | end_date         | datetime  | not null                               |
 
-project_owner_id references users
-index on project_owner_id
+* `project_owner_id` references users
+* index on project_owner_id
 
-`Tasks`
+`**Tasks**`
 
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
@@ -42,11 +42,11 @@ index on project_owner_id
 | start_date  | datetime  |                                        |
 | end_date    | datetime  | not null                               |
 
-author_id, assignee_id reference users
-project_id references projects
-index on project_id, author_id
+* `author_id`, assignee_id reference users
+* `project_id` references projects
+* index on project_id, author_id
 
-`Teams` (join table)
+`**Teams**` (join table)
 
 | column name      | data type | details                       |
 |------------------|-----------|-------------------------------|
@@ -54,5 +54,5 @@ index on project_id, author_id
 | project_owner_id | integer   | not null, unique, foreign key |
 | teammate_id      | integer   | not null, foreign key         |
 
-project_id references projects
-project_owner_id, teammate_id reference users
+* `project_id` references projects
+* `project_owner_id`, teammate_id reference users
