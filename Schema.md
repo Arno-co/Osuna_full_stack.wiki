@@ -55,4 +55,4 @@
 | `teammate_id`      | integer   | not null, foreign key         |
 
 * `project_id` references `projects`
-* `project_owner_id`, `teammate_id` reference `users`
+* `project_owner_id, teammate_id` reference `users`
