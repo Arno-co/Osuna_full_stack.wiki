@@ -50,14 +50,9 @@
 
 | `column name` | `data type` | `details`               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
-| description | string    |                       |
-
-## `project_teams` (join table)
-
-| `column name` | `data type` | `details`               |
-|------------------|-----------|-------------------------------|
+| `id`          | integer   | not null, primary key |
+| `name`        | string    | not null              |
+| `description` | string    |                       |
 | `project_id`       | integer   | not null, unique, foreign key |
 | `teammate_id`      | integer   | not null, foreign key         |
 
