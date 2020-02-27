@@ -7,54 +7,60 @@
                 username: 'Michael Jordan',
                 email: 'mj@bulls.com',
                 ownedProjects: [2],
+                partOfProjects: [2],
                 authoredTasks: [2,3],
                 assignedTasks: [2,3],
-                team: [2]
+                teams: [2]
             }.
             2: {
                 id: 2,
                 username: 'MCA',
                 email: 'mca@beastieboys.com',
                 ownedProjects: [3],
+                partOfProjects: [3],
                 authoredTasks: [],
                 assignedTasks: [],
-                team: [3]
+                teams: [3]
             },
             3: {
                 id: 3,
                 username: 'Captain',
                 email: 'germain@donika.com',
                 ownedProjects: [1],
+                partOfProjects: [1],
                 authoredTasks: [4,5],
                 assignedTasks: [4],
-                team: [1]
+                teams: [1]
             },
             4: {
                 id: 4,
                 username: 'Mike D',
                 email: 'miked@beastieboys.com',
                 ownedProjects: [],
+                partOfProjects: [3],
                 authoredTasks: [],
                 assignedTasks: [4],
-                team: [3]
+                teams: [3]
             },
             5: {
                 id: 5,
                 username: 'Ad Rock',
                 email: 'adrock@beastieboys.com',
                 ownedProjects: [],
+                partOfProjects: [3],
                 authoredTasks: [4],
                 assignedTasks: [5],
-                team: [3]
+                teams: [3]
             },
             6: {
                 id: 6,
                 username: 'Mousse',
                 email: 'greg@donika.com',
                 ownedProjects: [],
+                partOfProjects: [1],
                 authoredTasks: [],
                 assignedTasks: [2,3],
-                team: [1]
+                teams: [1]
             }
         },
         projects: {
@@ -88,9 +94,9 @@
                 id: 1,
                 title: 'Bring MCA back',
                 description: 'We need him!',
-                author_id: 5,
-                project_id: 3,
-                assignee_id: 4,
+                author: 5,
+                project: 3,
+                assignee: 4,
                 endDate: 06/30/2020,
                 milestone: true
             },
@@ -98,9 +104,9 @@
                 id: 2,
                 title: 'Train Hard',
                 description: 'Fly higher',
-                author_id: 1,
-                project_id: 2,
-                assignee_id: 1,
+                author: 1,
+                project: 2,
+                assignee: 1,
                 startDate: 02/26/2020,
                 endDate: 03/31/2020,
                 milestone: false
@@ -109,9 +115,9 @@
                 id: 3,
                 title: 'Train Harder',
                 description: 'Fly longer',
-                author_id: 1,
-                project_id: 2,
-                assignee_id: 1,
+                author: 1,
+                project: 2,
+                assignee: 1,
                 startDate: 04/01/2020,
                 endDate: 06/30/2020,
                 milestone: false
@@ -120,9 +126,9 @@
                 id: 4,
                 title: 'New sails',
                 description: 'Change Spinnaker',
-                author_id: 3,
-                project_id: 1,
-                assignee_id: 3,
+                author: 3,
+                project: 1,
+                assignee: 3,
                 startDate: 02/26/2020,
                 milestone: true
             },
@@ -130,9 +136,9 @@
                 id: 5,
                 title: 'Winch maintenance',
                 description: 'Take apart, clean, lubricate and put back together all winches. Replace if too damaged',
-                author_id: 3,
-                project_id: 1,
-                assignee_id: 6,
+                author: 3,
+                project: 1,
+                assignee: 6,
                 startDate: 01/06/2020,
                 endDate: 12/31/2021,
                 milestone: false
