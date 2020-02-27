@@ -1,6 +1,6 @@
  ## `users`
 
-| column name     | data type | details                   |
+| `column name` | `data type` | `details`               |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
@@ -16,7 +16,7 @@
 
 ## `projects`
 
-| column name      | data type | details                                |
+| `column name` | `data type` | `details`               |
 |------------------|-----------|----------------------------------------|
 | `id`               | integer   | not null, primary key                  |
 | `title`            | string    | not null, indexed, unique              |
@@ -30,7 +30,7 @@
 
 ## `tasks`
 
-| column name | data type | details                                |
+| `column name` | `data type` | `details`               |
 |-------------|-----------|----------------------------------------|
 | `id`          | integer   | not null, primary key                  |
 | `title`       | string    | not null, indexed, unique              |
@@ -46,9 +46,17 @@
 * `project_id` references `projects`
 * index on `project_id, author_id`
 
-## `teams` (join table)
+## `teams`
 
-| column name      | data type | details                       |
+| `column name` | `data type` | `details`               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| description | string    |                       |
+
+## `project_teams` (join table)
+
+| `column name` | `data type` | `details`               |
 |------------------|-----------|-------------------------------|
 | `project_id`       | integer   | not null, unique, foreign key |
 | `teammate_id`      | integer   | not null, foreign key         |
