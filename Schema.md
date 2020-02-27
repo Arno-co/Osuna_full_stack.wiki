@@ -22,8 +22,8 @@
 | `title`            | string    | not null, indexed, unique              |
 | `description`      | text      | not null                               |
 | `project_owner_id` | integer   | not null, indexed, unique, foreign key |
-| `start_date`       | datetime  | not null                               |
-| `end_date`         | datetime  | not null                               |
+| `start_date`       | t.datetime  | not null                               |
+| `end_date`         | t.datetime  | not null                               |
 
 * `project_owner_id` references `users`
 * index on `project_owner_id`
@@ -39,8 +39,8 @@
 | `project_id`  | integer   | not null, indexed, unique, foreign key |
 | `assignee_id` | integer   | not null, foreign key                  |
 | `milestone`   | boolean   | not null                               |
-| `start_date`  | datetime  |                                        |
-| `end_date`    | datetime  | not null                               |
+| `start_date`  | t.datetime  |                                        |
+| `end_date`    | t.datetime  | not null                               |
 
 * `author_id`, assignee_id reference `users`
 * `project_id` references `projects`
@@ -51,8 +51,7 @@
 | column name      | data type | details                       |
 |------------------|-----------|-------------------------------|
 | `project_id`       | integer   | not null, unique, foreign key |
-| `project_owner_id` | integer   | not null, unique, foreign key |
 | `teammate_id`      | integer   | not null, foreign key         |
 
 * `project_id` references `projects`
-* `project_owner_id, teammate_id` reference `users`
+* `teammate_id` reference `users`
