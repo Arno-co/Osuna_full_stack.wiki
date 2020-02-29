@@ -39,6 +39,7 @@
 | `project_id`  | integer   | not null, indexed, unique, foreign key |
 | `assignee_id` | integer   | not null, foreign key                  |
 | `milestone`   | boolean   | not null                               |
+| `completed`   | boolean   | not null                               |
 | `start_date`  | t.datetime  |                                        |
 | `end_date`    | t.datetime  | not null                               |
 
