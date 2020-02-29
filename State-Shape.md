@@ -96,7 +96,7 @@
                 description: 'We need him!',
                 author: 5,
                 project: 3,
-                assignee: 4,
+                assignee: [5,4],
                 endDate: 06/30/2020,
                 milestone: true
             },
@@ -106,7 +106,7 @@
                 description: 'Fly higher',
                 author: 1,
                 project: 2,
-                assignee: 1,
+                assignee: [1],
                 startDate: 02/26/2020,
                 endDate: 03/31/2020,
                 milestone: false
@@ -117,7 +117,7 @@
                 description: 'Fly longer',
                 author: 1,
                 project: 2,
-                assignee: 1,
+                assignee: [1],
                 startDate: 04/01/2020,
                 endDate: 06/30/2020,
                 milestone: false
@@ -128,7 +128,7 @@
                 description: 'Change Spinnaker',
                 author: 3,
                 project: 1,
-                assignee: 3,
+                assignee: [3],
                 startDate: 02/26/2020,
                 milestone: true
             },
@@ -138,7 +138,7 @@
                 description: 'Take apart, clean, lubricate and put back together all winches. Replace if too damaged',
                 author: 3,
                 project: 1,
-                assignee: 6,
+                assignee: [6],
                 startDate: 01/06/2020,
                 endDate: 12/31/2021,
                 milestone: false
@@ -149,21 +149,21 @@
                 id: 1,
                 name: 'Donika Crew',
                 description: 'Next Volvo winners',
-                projectId: 1,
+                projectId: [1],
                 teammates: [3,6]
             },
             2: {
                 id: 2,
                 name: 'Chicago Bulls',
                 description: 'Anti Detroit Pistons',
-                projectId: 1,
+                projectId: [2],
                 teammates: [1]
             },
             3: {
                 id: 3,
                 name: 'Beastie Boys',
                 description: 'Greatest Band Ever!',
-                projectId: 1,
+                projectId: [3],
                 teammates: [2,4,5]
             }
         }
