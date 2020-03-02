@@ -1,7 +1,7 @@
 
-Welcome to the Asana_full_stack wiki!
+Welcome to the Osuna_full_stack wiki!
 
-# Asana Design Documents
+# Osuna Design Documents
 
 * [Schema](https://github.com/Arno-co/Asana_full_stack/wiki/Schema)
 
