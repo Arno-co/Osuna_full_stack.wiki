@@ -9,5 +9,7 @@ Welcome to the Asana_full_stack wiki!
 
 [MVP List](https://github.com/Arno-co/Asana_full_stack/wiki/MVP-List)
 
+[Frontend Routes](https://github.com/Arno-co/Osuna_full_stack/wiki/Frontend-Routes)
+
 [Backend Routes](https://github.com/Arno-co/Asana_full_stack/wiki/Backend-Routes)
 
